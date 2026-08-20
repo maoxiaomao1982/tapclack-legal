@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TapClack 支持中心 —— 遇到问题？我们很乐意帮你。邮件：maoxiaomao198206@163.com">
+<title>TapClack 支持中心 · Igva Design</title>
+<style>
+  :root{
+    --bg:#faf8f5;
+    --paper:#ffffff;
+    --ink:#2b2730;
+    --muted:#8a8178;
+    --line:#efe8df;
+    --brand:#b8825a;
+    --brand-2:#d9ac7e;
+    --brand-soft:#f7eee3;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(184,130,90,.12);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue","Segoe UI",Arial,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased;
+  }
+  .topbar{max-width:860px;margin:0 auto;padding:22px 24px 0;display:flex;align-items:center;gap:10px}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.4px}
+  .logo .mark{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;font-size:15px;font-weight:800;box-shadow:var(--shadow)}
+  .logo small{color:var(--muted);font-weight:600;font-size:13px}
+
+  .hero{max-width:860px;margin:18px auto 0;padding:46px 34px 40px;border-radius:26px;
+    background:radial-gradient(120% 120% at 0% 0%,#f5ede2 0%,#faf8f5 55%);
+    border:1px solid var(--line);box-shadow:var(--shadow);text-align:center}
+  .pill{display:inline-block;background:#fff;color:var(--brand);border:1px solid #e8d6c2;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+  .hero h1{margin:0;font-size:34px;letter-spacing:.5px}
+  .hero .lead{color:var(--muted);margin-top:12px;font-size:15px}
+
+  .wrap{max-width:760px;margin:0 auto;padding:8px 22px 60px}
+
+  .contact{
+    background:linear-gradient(135deg,#f5ede2,#faf8f5);
+    border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin:22px 0;text-align:center;box-shadow:var(--shadow)
+  }
+  .contact p{color:var(--muted);margin:0 0 16px;font-size:15px}
+  .mail{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--brand-2),var(--brand));
+    color:#fff;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:14px;font-size:16px;box-shadow:var(--shadow)}
+  .mail:hover{opacity:.94;text-decoration:none}
+  .contact .addr{margin-top:14px;color:var(--muted);font-size:14px}
+  .contact .addr a{font-weight:700}
+
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px 26px;margin:22px 0;box-shadow:0 6px 18px rgba(43,39,48,.04)}
+  .card h2{display:flex;align-items:center;gap:10px;font-size:19px;margin:0 0 6px}
+  .card h2 .dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand))}
+
+  details{border-top:1px solid var(--line);padding:14px 2px}
+  details:first-of-type{border-top:none}
+  summary{cursor:pointer;font-weight:600;font-size:15.5px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--brand);font-size:20px;font-weight:700}
+  details[open] summary::after{content:"–"}
+  details p{margin:10px 0 2px;color:#4a4450;font-size:15px}
+
+  a{color:var(--brand);text-decoration:none;font-weight:600}
+  a:hover{text-decoration:underline}
+
+  footer{max-width:760px;margin:34px auto 0;padding:22px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+  .sig{font-weight:700;color:var(--ink);letter-spacing:.5px}
+  .sig span{color:var(--brand)}
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="logo"><span class="mark">I</span> Igva Design <small>· studio</small></div>
+  </div>
+
+  <section class="hero">
+    <span class="pill">支持中心 / Support</span>
+    <h1>TapClack</h1>
+    <p class="lead">遇到问题？我们很乐意帮你 🐾</p>
+  </section>
+
+  <div class="wrap">
+
+    <div class="contact">
+      <p>无论是 Bug、建议还是想要新功能，欢迎随时联系</p>
+      <a class="mail" href="mailto:maoxiaomao198206@163.com?subject=TapClack%20%E7%94%A8%E6%88%B7%E5%8F%8D%E9%A6%88">✉️ 发送邮件给我们</a>
+      <div class="addr">支持邮箱：<a href="mailto:maoxiaomao198206@163.com">maoxiaomao198206@163.com</a></div>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>常见问题</h2>
+      <details open>
+        <summary>我打的字会被上传吗？</summary>
+        <p>不会。TapClack 完全离线运行，没有任何网络请求，你输入的所有内容都只保存在设备本地。</p>
+      </details>
+      <details>
+        <summary>支持哪些键盘和输入法？</summary>
+        <p>支持系统自带的所有输入法（拼音、英文、五笔等），也支持外接键盘，直接敲字即可。</p>
+      </details>
+      <details>
+        <summary>打字的声音可以关闭吗？</summary>
+        <p>可以。在设置中可以随时开关打字机音效，也可单独调节音量大小。</p>
+      </details>
+      <details>
+        <summary>打错字了怎么办？</summary>
+        <p>像真实打字机一样，敲下的字不会消失——这正是它的复古乐趣。你可以用退格键修正，或换一张"新纸"重新开始。</p>
+      </details>
+      <details>
+        <summary>App 闪退怎么办？</summary>
+        <p>请附上设备型号、系统版本与复现步骤发邮件给我们，我们会尽快修复。</p>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>反馈建议</h2>
+      <p>你的每条反馈都会进入我们的迭代清单。想让 TapClack 更好用，随时写信给我们 🙌</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <span>© 2026 TapClack · Igva Design</span>
+    <span class="sig">Igva Design <span>✦</span> 用心做小工具</span>
+  </footer>
+
+</body>
+</html>
